@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CondoHub - Política de Privacidade & Termos de Uso</title>
+  <meta name="description" content="Política de Privacidade e Termos de Uso oficiais da plataforma CondoHub.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <style>
+    :root {
+      --bg: #0B0E14;
+      --card-bg: #151A22;
+      --card-subtle: #1F2633;
+      --border: #242C3D;
+      --primary: #00E676;
+      --primary-muted: rgba(0, 230, 118, 0.12);
+      --text-main: #FFFFFF;
+      --text-muted: #94A3B8;
+      --text-dim: #64748B;
+      --warning: #F59E0B;
+      --warning-bg: rgba(245, 158, 11, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 24px 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 780px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 32px 0 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      margin-bottom: 6px;
+    }
+
+    .logo span {
+      color: var(--primary);
+    }
+
+    .tagline {
+      color: var(--text-muted);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .nav-tabs {
+      display: flex;
+      background: var(--card-bg);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 28px;
+      gap: 4px;
+    }
+
+    .nav-btn {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn.active {
+      background: var(--primary);
+      color: #000000;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .updated-date {
+      color: var(--text-dim);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .highlight-box {
+      background: var(--primary-muted);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: #E2E8F0;
+      font-weight: 500;
+    }
+
+    .warning-box {
+      background: var(--warning-bg);
+      border-left: 4px solid var(--warning);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: #FDE68A;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+      line-height: 1.7;
+    }
+
+    ul {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-left: 20px;
+      margin-bottom: 16px;
+      line-height: 1.7;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 0 20px;
+      color: var(--text-dim);
+      font-size: 12px;
+      border-top: 1px solid var(--border);
+      margin-top: 32px;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">CONDO<span>HUB</span></div>
+      <div class="tagline">Garagem, Classificados & Serviços do seu Condomínio em um só lugar</div>
+    </header>
+
+    <div class="nav-tabs">
+      <button id="btn-privacy" type="button" class="nav-btn active">Política de Privacidade</button>
+      <button id="btn-terms" type="button" class="nav-btn">Termos de Uso</button>
+    </div>
+
+    <!-- SEÇÃO: POLÍTICA DE PRIVACIDADE -->
+    <div id="tab-privacy" class="tab-content active">
+      <div class="card">
+        <h1>Política de Privacidade do CondoHub</h1>
+        <div class="updated-date">Última Atualização: 29 de Novembro de 2026</div>
+
+        <div class="highlight-box">
+          🛡️ <strong>Privacidade & Isolamento por Condomínio:</strong> O acesso aos murais é restrito exclusivamente a moradores verificados e aprovados pela administração do respectivo condomínio. Seu número de WhatsApp é criptografado em repouso e nunca fica exposto em texto claro nos anúncios.
+        </div>
+
+        <h2>1. Dados Coletados e Finalidade</h2>
+        <p>Para operar a comunicação interna entre vizinhos de forma segura, o CondoHub coleta e processa apenas os dados estritamente necessários:</p>
+        <ul>
+          <li><strong>Dados de Identificação e Autenticação:</strong> Nome completo, endereço de e-mail, senha (armazenada apenas como hash criptográfico irreversível) ou identificador de autenticação via Google OAuth.</li>
+          <li><strong>Vínculo Condominial:</strong> Condomínio selecionado, bloco/torre e número da unidade/apartamento, utilizados para validação pela administração interna.</li>
+          <li><strong>Contato via WhatsApp:</strong> Número de celular com DDD, necessário para viabilizar o contato direto externo quando há interesse em uma vaga, item ou serviço.</li>
+          <li><strong>Conteúdo Publicado:</strong> Títulos, descrições, valores, disponibilidade, marcações em planta de garagem e imagens enviadas nos murais.</li>
+        </ul>
+
+        <h2>2. Proteção do Número de WhatsApp e Mascaramento</h2>
+        <p>Adotamos medidas técnicas específicas para evitar a raspagem automatizada (<em>scraping</em>) de contatos dos moradores:</p>
+        <ul>
+          <li>O telefone é armazenado no banco de dados com <strong>criptografia autenticada AES-256-GCM</strong>.</li>
+          <li>Nos cartões e listagens públicas do condomínio, exibe-se apenas uma versão parcialmente mascarada (ex.: <code>(11) 9****-**89</code>).</li>
+          <li>O link de redirecionamento para o WhatsApp só é gerado sob demanda no servidor mediante solicitação autenticada de um morador com cadastro <strong>aprovado</strong> no mesmo condomínio, sujeita a limites de taxa (<em>rate limiting</em>) e proteção antibot.</li>
+        </ul>
+
+        <h2>3. Armazenamento, Infraestrutura e Compartilhamento</h2>
+        <p>Os dados cadastrais e anúncios são armazenados em banco de dados PostgreSQL isolado logicamente por condomínio (<em>multi-tenant</em>), e as imagens enviadas são hospedadas em armazenamento de objetos seguro.</p>
+        <p><strong>O CondoHub não vende, aluga ou compartilha dados pessoais de moradores com corretores, anunciantes externos ou terceiros para fins comerciais.</strong></p>
+
+        <h2>4. Retenção e Expiração de Anúncios</h2>
+        <ul>
+          <li>Anúncios da seção de <strong>Classificados</strong> possuem ciclo ativo de <strong>15 dias</strong>, expirando automaticamente caso não sejam renovados pelo autor.</li>
+          <li>Cookies de sessão são utilizados exclusivamente para manter a autenticação segura (<code>HttpOnly</code>), sem rastreamento publicitário entre sites.</li>
+        </ul>
+
+        <h2>5. Direitos do Titular (LGPD)</h2>
+        <p>Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode solicitar a confirmação de tratamento, correção de dados cadastrais, encerramento de anúncios ou exclusão definitiva da sua conta e registros vinculados a qualquer momento.</p>
+
+        <h2>6. Contato e Encarregado (DPO)</h2>
+        <p>Para dúvidas, solicitações sobre privacidade ou exercício de direitos da LGPD, entre em contato pelo e-mail: <a href="mailto:contato@tamagolabs.com.br" style="color: var(--primary);">contato@tamagolabs.com.br</a>.</p>
+      </div>
+    </div>
+
+    <!-- SEÇÃO: TERMOS DE USO -->
+    <div id="tab-terms" class="tab-content">
+      <div class="card">
+        <h1>Termos de Uso do CondoHub</h1>
+        <div class="updated-date">Última Atualização: 29 de Novembro de 2026</div>
+
+        <div class="warning-box">
+          ⚠️ <strong>Plataforma de Intermediação Comunitária:</strong> O CondoHub atua exclusivamente como mural digital interno para facilitar o contato entre moradores do mesmo condomínio. Todas as negociações, pagamentos, entregas e acordos ocorrem diretamente entre as partes envolvidas.
+        </div>
+
+        <h2>1. Aceitação e Elegibilidade</h2>
+        <p>Ao criar uma conta e solicitar vínculo a um condomínio no CondoHub, você declara ser morador, proprietário ou usuário autorizado da unidade informada e concorda integralmente com estes Termos de Uso e com a Política de Privacidade.</p>
+        <p>A liberação de acesso aos murais depende da aprovação prévia pelo administrador/síndico responsável pelo condomínio na plataforma.</p>
+
+        <h2>2. Regras de Convivência e Conteúdo Proibido</h2>
+        <p>O usuário compromete-se a manter a boa-fé e a respeitar o regimento interno do condomínio, sendo expressamente proibido:</p>
+        <ul>
+          <li>Publicar anúncios falsos, enganosos, ilícitos ou de itens/serviços proibidos por lei ou pela convenção condominial.</li>
+          <li>Coletar, armazenar ou divulgar contatos de outros moradores para fins de spam, telemarketing ou repasse a terceiros.</li>
+          <li>Tentar burlar controles de autenticação, limites de requisição ou isolamento entre condomínios.</li>
+        </ul>
+
+        <h2>3. Isenção de Responsabilidade nas Negociações</h2>
+        <p>O CondoHub e a <strong>tamago labs</strong> não participam, garantem ou intermediam financeiramente locações ou empréstimos de vagas de garagem, compras, vendas, doações ou prestações de serviços anunciadas pelos moradores.</p>
+        <p>Cada usuário é integralmente responsável pela veracidade das informações publicadas, pela verificação das condições dos itens/serviços e pelo cumprimento das normas internas do seu condomínio.</p>
+
+        <h2>4. Propriedade Intelectual e Licença</h2>
+        <p>O CondoHub, incluindo seu código-fonte, identidade visual, estrutura e funcionalidades, é um software proprietário de código fechado pertencente à <strong>tamago labs</strong>. É proibida a cópia, redistribuição, engenharia reversa ou exploração comercial não autorizada. Todos os direitos são reservados.</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>CondoHub © 2026 • Desenvolvido por <a href="https://tamagolabs.com.br" target="_blank" rel="noopener">tamago labs</a></p>
+    </footer>
+  </div>
+
+  <script>
+    const btnPrivacy = document.getElementById('btn-privacy');
+    const btnTerms = document.getElementById('btn-terms');
+    const tabPrivacy = document.getElementById('tab-privacy');
+    const tabTerms = document.getElementById('tab-terms');
+
+    function showPrivacy() {
+      tabPrivacy.classList.add('active');
+      tabTerms.classList.remove('active');
+      btnPrivacy.classList.add('active');
+      btnTerms.classList.remove('active');
+    }
+
+    function showTerms() {
+      tabTerms.classList.add('active');
+      tabPrivacy.classList.remove('active');
+      btnTerms.classList.add('active');
+      btnPrivacy.classList.remove('active');
+    }
+
+    btnPrivacy.addEventListener('click', showPrivacy);
+    btnTerms.addEventListener('click', showTerms);
+  </script>
+</body>
+</html>
